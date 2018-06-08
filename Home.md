@@ -18,7 +18,7 @@ Ronald beispielsweise hat in Python ein Skript gebaut um Verben in der ersten Pe
 
 Dem unbelebten Subjekt Highway 7 wird hier durch “fictive motion” (Talmy) agency zugeschrieben, durch die Konstruktionen avoiding, going right through and going straight. In der erzählerisch priviligierten Anfangssequenz (3. Satz) charakterisieren diese Verbverwendungen (plus Adverbien und Präpositionen) die Landschaft - und so implizit auch die Person aus deren Perspektive erzählt wird. 
 
-``Die Idee ist hier also, uns beim Hackathon mit Ressourcen wie Syntaktischem Parsing, Named Entity Recognition und POS-Tagging auszuprobieren – und auch Semantische Informationen aus dem GermaNet zu ziehen. Dazu könnten basale Informationen zur narrativen Perspektive aufzutragen sein (händisch). Und weitere… ob die Datenmenge ausreicht für distributionelle Semantik müsste @Ronald am besten beurteilen können.
+> Die Idee ist hier also, uns beim Hackathon mit Ressourcen wie Syntaktischem Parsing, Named Entity Recognition und POS-Tagging auszuprobieren – und auch Semantische Informationen aus dem GermaNet zu ziehen. Dazu könnten basale Informationen zur narrativen Perspektive aufzutragen sein (händisch). Und weitere… ob die Datenmenge ausreicht für distributionelle Semantik müsste @Ronald am besten beurteilen können.
 
 Das Ziel ist es dabei, den Grad der Belebtheit, Anschaulichkeit der Prosa durch den Fokus auf die Verben (und «ihre» Adverben und Präpositionen) als die Gelenkstellen des Erzählens beurteilen zu können.
 
