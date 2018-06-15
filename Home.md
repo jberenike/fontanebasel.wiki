@@ -16,11 +16,17 @@ Ronald beispielsweise hat in Python ein Skript gebaut um Verben in der ersten Pe
 
 > Highway 7 now avoided towns that it used to go right through, and it went straight in places where, as she remembered, there used to be curves (Alice Munro, Passion, Sentence 3).
 
-Dem unbelebten Subjekt Highway 7 wird hier durch “fictive motion” (Talmy) agency zugeschrieben, durch die Konstruktionen avoiding, going right through and going straight. In der erzählerisch priviligierten Anfangssequenz (3. Satz) charakterisieren diese Verbverwendungen (plus Adverbien und Präpositionen) die Landschaft - und so implizit auch die Person aus deren Perspektive erzählt wird. 
+Dem unbelebten Subjekt Highway 7 wird hier durch “fictive motion” (Talmy, Matlock) agency zugeschrieben, durch die Konstruktionen avoiding, going right through and going straight. In der erzählerisch priviligierten Anfangssequenz (3. Satz) charakterisieren diese Verbverwendungen (plus Adverbien und Präpositionen) die Landschaft - und so implizit auch die Person aus deren Perspektive erzählt wird. 
 
-> Die Idee ist hier also, uns beim Hackathon mit Ressourcen wie Syntaktischem Parsing, Named Entity Recognition und POS-Tagging auszuprobieren – und auch Semantische Informationen aus dem GermaNet zu ziehen. Dazu könnten basale Informationen zur narrativen Perspektive aufzutragen sein (händisch). Und weitere… ob die Datenmenge ausreicht für distributionelle Semantik müsste @Ronald am besten beurteilen können.
+Die Idee ist hier also, uns beim Hackathon mit Ressourcen wie Syntaktischem Parsing, Named Entity Recognition und POS-Tagging auszuprobieren – und auch Semantische Informationen aus dem GermaNet bzw. FrameNet zu ziehen. Dazu könnten basale Informationen zur narrativen Perspektive aufzutragen sein (händisch). Und weitere… 
+- ob die Datenmenge ausreicht für distributionelle Semantik müsste @Ronald am besten beurteilen können.
+> FrameNet 
+http://www.laits.utexas.edu/gframenet/links.html 
+http://www.coli.uni-saarland.de/projects/salsa/fnt/
+> "Semantische Rolle" in wikipedia (!) https://de.wikipedia.org/wiki/Semantische_Rolle 
 
-Das Ziel ist es dabei, den Grad der Belebtheit, Anschaulichkeit der Prosa durch den Fokus auf die Verben (und «ihre» Adverben und Präpositionen) als die Gelenkstellen des Erzählens beurteilen zu können.
+
+Das Ziel ist es dabei, den Grad der Belebtheit, Anschaulichkeit der Prosa durch den Fokus auf die Verben (und «ihre» Adverben und Präpositionen) als die Gelenkstellen des Erzählens beurteilen zu können. Wichtig dabei, auch aus methodologischer Sicht, scheinen v.a. aber die Subjekte zu sein.
 
 Ich hoffe, dass Ihr alle mit diesem gesteckten Rahmen auf Eure Kosten kommen könnt – dies als ersten Aufschlag. Über Ideen und Ergänzungen von Euch freu ich mich!
 
